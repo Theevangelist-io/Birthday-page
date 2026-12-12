@@ -1,0 +1,13 @@
+Drop Kayode's photos in this folder using these exact filenames:
+
+- photo-01.jpg  -> Hero Portrait (4:5)
+- photo-02.jpg  -> Memory Strip 01 (4:3)
+- photo-03.jpg  -> Memory Strip 02 (4:3)
+- photo-04.jpg  -> Memory Strip 03 (4:3)
+- photo-05.jpg  -> Featured Reel / Soundtrack Cover (16:9)
+- photo-06.jpg  -> Chapter 01 Square Photo (1:1)
+- photo-07.jpg  -> Chapter 02 Square Photo (1:1)
+- photo-08.jpg  -> Closing Letter Portrait (3:4)
+
+As soon as a file is placed here with its matching name, it automatically replaces the placeholder frame on the page.
+
